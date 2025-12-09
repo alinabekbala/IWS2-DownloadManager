@@ -1,0 +1,11 @@
+# outputs
+out/
+target/
+.idea/
+*.iml
+/bin/
+/downloads/
+/.idea/
+/.vscode/
+/*.class
+*.tmp
